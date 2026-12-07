@@ -1,0 +1,7 @@
+i.MX95 CALIXTO OPTIMA  BOARD
+M:	Calixto Systems Pvt. Ltd
+S:	Maintained
+F:	board/calixto/imx95_optima
+F:	include/configs/imx95_optima.h
+F:	configs/imx95_calixto_optima_2gb_defconfig
+F:	configs/imx95_calixto_optima_4gb_defconfig
